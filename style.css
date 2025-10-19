@@ -1,0 +1,571 @@
+/* =========================
+   RESET Y ESTILOS BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff0f6; /* fondo rosado suave */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =========================
+   HEADER Y MENÚ
+========================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #ff66b2, #a64ca6); /* rosado a morado */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 60px;
+}
+
+/* MENÚ SUPERIOR (siempre visible) */
+.menu-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.menu-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu-links a:hover {
+  color: #ffcccc;
+}
+
+/* HAMBURGER (siempre visible) */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 30px;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+/* =========================
+   PANEL LATERAL
+========================= */
+.side-nav {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 260px;
+  height: 100%;
+  background: linear-gradient(180deg, #ff66b2, #a64ca6);
+  padding-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: 0.3s;
+  z-index: 1001;
+}
+
+.side-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.side-nav a:hover {
+  background-color: #ff3366;
+}
+
+.side-nav.active {
+  left: 0;
+}
+
+.side-label {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+  margin-top: 1rem;
+}
+
+/* =========================
+   BUSCADOR
+========================= */
+.search-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.search-wrap input {
+  padding: 0.7rem 1rem;
+  width: 250px;
+  border: 2px solid #a64ca6;
+  border-radius: 25px 0 0 25px;
+  outline: none;
+}
+
+.search-wrap button {
+  padding: 0.7rem 1rem;
+  border: 2px solid #a64ca6;
+  border-left: none;
+  border-radius: 0 25px 25px 0;
+  background-color: #a64ca6;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-wrap button:hover {
+  background-color: #ff3366;
+}
+
+/* =========================
+   CARRUSEL
+========================= */
+.carousel-section {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slides {
+  width: 80%;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.slides img {
+  width: 100%;
+  display: none;
+  transition: 0.5s;
+}
+
+.slides img.active {
+  display: block;
+}
+
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 51, 102, 0.8); /* rojo fuerte semitransparente */
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.carousel .prev {
+  left: 1%;
+}
+
+.carousel .next {
+  right: 1%;
+}
+
+.carousel button:hover {
+  background-color: rgba(255, 51, 102, 1);
+}
+
+/* =========================
+   SECCIONES HISTORIA Y ESENCIA
+========================= */
+.contenedor-secciones {
+  padding: 2rem;
+}
+
+.historia, .seccion-empresa {
+  margin-bottom: 3rem;
+}
+
+.contenedor-historia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+.historia-texto {
+  flex: 1;
+}
+
+.historia-imagen img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* Tarjetas de empresa */
+.contenedor-empresa {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta-empresa {
+  background-color: #ffe6f0;
+  padding: 1.5rem;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+.contenedor-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 0;
+}
+
+.tarjeta-producto {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.tarjeta-producto img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.btn-detalle {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #ff3366; /* rojo */
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-detalle:hover {
+  background-color: #ff1a4d;
+}
+
+/* =========================
+   MODAL
+========================= */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.6);
+}
+
+.modal-contenido {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 2rem;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  position: relative;
+}
+
+.cerrar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.btn-comprar {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  background-color: #ff3366;
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.btn-comprar:hover {
+  background-color: #ff1a4d;
+}
+
+/* =========================
+   CONTACTO
+========================= */
+.contenedor-contacto {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.formulario-container, .mapa-container {
+  flex: 1;
+  min-width: 280px;
+}
+
+form label {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: 1px solid #a64ca6;
+}
+
+.btn-enviar {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 25px;
+  background-color: #ff3366;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-enviar:hover {
+  background-color: #ff1a4d;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.site-footer {
+  background: linear-gradient(135deg, #ff66b2, #a64ca6);
+  color: #fff;
+  padding: 2rem 1rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-section h3 {
+  margin-bottom: 1rem;
+}
+
+.footer-section p, .footer-section a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.social-icons img {
+  width: 35px;
+  margin: 0 5px;
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  border-top: 1px solid #fff;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.menu-text {
+  text-align: center;              /* Centrar horizontalmente */
+  font-size: 1.5rem;               /* Tamaño grande */
+  font-weight: bold;                /* Negrita */
+  color: #fff;                      /* Color blanco */
+  background: linear-gradient(90deg, #ff66b2, #a64ca6); /* Degradado rosa a morado */
+  display: inline-block;            /* Ajusta al tamaño del texto */
+  padding: 0.5rem 2rem;             /* Espacio dentro del bloque */
+  border-radius: 25px;              /* Bordes redondeados */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Sombra */
+  transition: transform 0.3s, box-shadow 0.3s; /* Efecto hover */
+  cursor: default;
+  margin: 2rem auto;                /* Centrado vertical y horizontal */
+}
+
+/* --- ICONO CARRITO FLOTANTE --- */
+.chat-icon {
+  position: fixed;             /* Siempre visible */
+  bottom: 25px;                /* Distancia desde abajo */
+  right: 25px;                 /* Distancia desde la derecha */
+  background: linear-gradient(135deg, #a64ca6, #66ebff); /* Degradado morado → rosa */
+  color: white;                /* Color del ícono */
+  font-size: 1.8rem;           /* Tamaño del carrito */
+  padding: 15px 20px;          /* Espaciado interno */
+  border-radius: 50px;         /* Forma circular */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Sombra elegante */
+  cursor: pointer;             /* Cambia a manito */
+  z-index: 2000;               /* Encima de todo */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover (al pasar el mouse) */
+.chat-icon:hover {
+  transform: scale(1.1); /* Pequeño zoom */
+  box-shadow: 0 6px 20px rgba(255, 102, 178, 0.6);
+}
+
+/* Efecto clic */
+.chat-icon:active {
+  transform: scale(0.95);
+  background: linear-gradient(135deg, #8b3c8b, #ff3366);
+}
+
+
+#menuLinks {
+  display: flex;
+  justify-content: center;   /* Centra los enlaces horizontalmente */
+  gap: 2rem;                 /* Espacio entre enlaces */
+  background-color: #a64ca6; /* Morado */
+  padding: 1rem 0;           /* Espaciado arriba y abajo */
+  border-bottom: 2px solid #ff66b2; /* Opcional: línea rosa debajo */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra suave */
+  position: sticky;          /* Que quede fijo al hacer scroll */
+  top: 0;
+  z-index: 1000;
+}
+
+#menuLinks a {
+  color: #fff;               /* Texto blanco */
+  text-decoration: none;     /* Quitar subrayado */
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+#menuLinks a:hover {
+  color: #ff66b2;            /* Cambia a rosa al pasar el mouse */
+  transform: scale(1.05);    /* Pequeño efecto de zoom */
+}
+.logo img {
+  width: 180px; /* Ajusta según tu diseño */
+  filter: drop-shadow(0 0 10px #ff66b2) drop-shadow(0 0 20px #a64ca6);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Pequeño efecto al pasar el mouse */
+.logo img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 15px #ff99cc) drop-shadow(0 0 30px #a64ca6);
+}
+/* SECCIÓN HISTORIA GENERAL */
+.historia {
+  background: linear-gradient(135deg, #fff 40%, #ffe6f2 100%);
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-historia {
+  max-width: 1100px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(166, 76, 166, 0.3);
+  padding: 40px;
+  transition: transform 0.3s ease;
+}
+
+.contenedor-historia:hover {
+  transform: scale(1.02);
+}
+
+/* ESTRUCTURA INTERNA */
+.historia-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+}
+
+/* TEXTO */
+.historia-texto {
+  flex: 1 1 50%;
+}
+
+.historia-texto h2 {
+  color: #a64ca6;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  text-shadow: 1px 1px 2px #ffb6d5;
+}
+
+.historia-texto p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* IMAGEN */
+.historia-imagen {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.historia-imagen img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(166, 76, 166, 0.4);
+  transition: transform 0.4s ease;
+}
+
+.historia-imagen img:hover {
+  transform: scale(1.05);
+}

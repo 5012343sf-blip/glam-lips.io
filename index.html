@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glam Lips - Labiales de Lujo</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="imagenes/logo.jpg" />
+</head>
+
+<body>
+  <!-- MENÚ SUPERIOR -->
+  <nav class="menu-links" id="menuLinks">
+    <a href="#inicio">Inicio</a>
+    <a href="#cuenta">Mi Cuenta</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="logo">
+      <img src="imagenes/logo.jpg" alt="Logo de Glam Lips" onclick="location.reload()" />
+      <h1>Glam Lips</h1>
+    </div>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- PANEL LATERAL HAMBURGUESA -->
+  <nav class="side-nav" id="sideNav">
+    <p class="menu-text">MENÚ</p>
+    <a href="#inicio" class="nav-icon"><span>🏠</span> Inicio</a>
+    <a href="#nosotros" class="nav-icon"><span>💋</span> Nosotros</a>
+    <a href="#productos" class="nav-icon"><span>💄</span> Productos</a>
+    <a href="#contacto" class="nav-icon"><span>📞</span> Contacto</a>
+  </nav>
+
+  <!-- BUSCADOR -->
+  <div class="search-wrap">
+    <input id="nav-search" type="search" placeholder="Buscar tonos..." aria-label="Buscar tonos de labial" />
+    <button id="search-btn">Buscar</button>
+  </div>
+
+  <main>
+    <!-- SECCIÓN DE CARRUSEL AUTOMÁTICO -->
+    <section id="carrusel-labiales" class="carousel-section">
+      <h2>✨ Nuestras Colecciones de Labiales ✨</h2>
+      <div class="carousel">
+        <div class="slides">
+          <img src="imagenes/carrusel1.jpg" alt="Labial Rojo" class="slide active" />
+          <img src="imagenes/carrusel2.webp" alt="Labial Rosa" class="slide" />
+          <img src="imagenes/carrusel3.jpg" alt="Labial Nude" class="slide" />
+        </div>
+        <div class="carousel-buttons">
+          <span class="dot active" onclick="currentSlide(0)"></span>
+          <span class="dot" onclick="currentSlide(1)"></span>
+          <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section id="historia" class="historia">
+      <div class="contenedor-historia">
+        <div class="historia-texto">
+          <h2>Nuestra Historia</h2>
+          <p>
+            Desde 2010, <strong>Glam Lips</strong> ha redefinido la belleza con labiales que combinan color intenso,
+            textura aterciopelada y larga duración. Nacimos con una sola misión: realzar la confianza y elegancia de cada sonrisa.
+          </p>
+          <p>
+            Nuestros tonos están inspirados en la moda, el arte y la diversidad de la belleza femenina.
+            Cada colección es creada con pasión y los mejores ingredientes para brindar una experiencia única.
+          </p>
+          <p>En Glam Lips creemos que cada color cuenta una historia: la tuya 💋.</p>
+        </div>
+        <div class="historia-imagen">
+          <img src="imagenes/historia1.avif" alt="Historia de Glam Lips" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ESENCIA -->
+    <section id="empresa" class="seccion-empresa">
+      <h2>Nuestra Esencia</h2>
+      <div class="contenedor-empresa">
+        <div class="tarjeta-empresa">
+          <h3>Visión</h3>
+          <p>Ser la marca líder en labiales de lujo reconocida por calidad, innovación y belleza consciente.</p>
+        </div>
+        <div class="tarjeta-empresa">
+          <h3>Misión</h3>
+          <p>Crear labiales que inspiren confianza, autenticidad y elegancia, cuidando los labios y el planeta.</p>
+        </div>
+        <div class="tarjeta-empresa">
+          <h3>Valores</h3>
+          <ul>
+            <li>💎 Calidad Premium</li>
+            <li>🌿 Ingredientes Naturales</li>
+            <li>💖 Amor por la Belleza</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE PRODUCTOS -->
+<section id="productos" class="seccion-productos">
+  <h2>💄 Nuestra Colección</h2>
+  <div class="contenedor-productos">
+    <!-- Producto 1 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Velvet Red'" data-descripcion="Tono rojo intenso con acabado mate y textura suave. Ideal para un look elegante y duradero." data-imagen="">
+      <img src="imagenes/producto1.jpg" alt="Labial Rojo Mate" />
+      <h3>Labial 'Velvet Red'</h3>
+      <p>Color intenso y textura aterciopelada.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Pink Dream'" data-descripcion="Rosa pastel con acabado cremoso y brillo natural. Perfecto para un look fresco y romántico." data-imagen="img/labial2.jpg">
+      <img src="imagenes/producto2.jpg" alt="Labial Rosa" />
+      <h3>Labial 'Pink Dream'</h3>
+      <p>Rosa pastel con brillo natural.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Nude Elegance'" data-descripcion="Tono nude con fórmula hidratante y cobertura ligera. Resalta la belleza natural de tus labios." data-imagen="img/labial3.jpg">
+      <img src="imagenes/producto3.webp" alt="Labial Nude" />
+      <h3>Labial 'Nude Elegance'</h3>
+      <p>Natural, suave e hidratante.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+
+    <!-- Producto 4 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Berry Kiss'" data-descripcion="Morado intenso con acabado satinado. Perfecto para destacar tus labios en cualquier ocasión." data-imagen="img/labial4.jpg">
+      <img src="imagenes/producto4.webp" alt="Labial Morado" />
+      <h3>Labial 'Berry Kiss'</h3>
+      <p>Color profundo con brillo sutil.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+
+    <!-- Producto 5 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Coral Passion'" data-descripcion="Tono coral vibrante con acabado luminoso. Da un toque de energía y frescura a tu look." data-imagen="img/labial5.jpg">
+      <img src="imagenes/producto5.jpeg" alt="Labial Coral" />
+      <h3>Labial 'Coral Passion'</h3>
+      <p>Vibrante y luminoso.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+
+    <!-- Producto 6 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Cherry Glam'" data-descripcion="Rojo cereza con acabado brillante. Perfecto para resaltar tu sonrisa." data-imagen="img/labial6.jpg">
+      <img src="imagenes/producto6.webp" alt="Labial Cereza" />
+      <h3>Labial 'Cherry Glam'</h3>
+      <p>Rojo cereza brillante.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+
+    <!-- Producto 7 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Golden Glow'" data-descripcion="Tono dorado con reflejos metálicos. Ideal para eventos de noche o looks glamorosos." data-imagen="img/labial7.jpg">
+      <img src="imagenes/producto7.jpg" alt="Labial Dorado" />
+      <h3>Labial 'Golden Glow'</h3>
+      <p>Reflejos metálicos sofisticados.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+
+    <!-- Producto 8 -->
+    <div class="tarjeta-producto" data-nombre="Labial 'Rose Petal'" data-descripcion="Tono rosa natural con fórmula ligera e hidratante. Aporta frescura al rostro." data-imagen="img/labial8.jpg">
+      <img src="imagenes/producto8.jpeg" alt="Labial Rosa Natural" />
+      <h3>Labial 'Rose Petal'</h3>
+      <p>Ligero y natural.</p>
+      <button class="btn-detalle">Ver Detalle</button>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL PARA DETALLE DEL PRODUCTO -->
+<div id="modalDetalle" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar">&times;</span>
+    <img id="imagenDetalle" src="" alt="Imagen del producto" />
+    <h3 id="nombreDetalle"></h3>
+    <p id="descripcionDetalle"></p>
+    <button id="btnComprar" class="btn-comprar">Comprar</button>
+  </div>
+</div>
+
+<br><br>
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion-contacto">
+      <h2>Contáctanos y Visítanos</h2>
+      <div class="contenedor-contacto">
+        <div class="formulario-container">
+          <h3>Envíanos un Mensaje</h3>
+          <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required />
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" rows="5" required></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+          </form>
+        </div>
+        <div class="mapa-container">
+          <h3>Nuestra Ubicación</h3>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18..." width="100%" height="450" style="border:0;" allowfullscreen=""></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ICONO CARRITO -->
+  <div class="chat-icon" id="cart-btn">🛒</div>
+<br><br>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Contáctanos</h3>
+        <p>📍 Calle Glamour #88, Ciudad Belleza</p>
+        <p>📞 +503 7590-5678</p>
+        <p>✉ contacto@glamlips.com</p>
+      </div>
+      <div class="footer-section">
+        <h3>Síguenos</h3>
+        <div class="social-icons">
+          <a href="#"><img src="imagenes/facebook.jpg" alt="Facebook" /></a>
+          <a href="#"><img src="imagenes/instagram.png" alt="Instagram" /></a>
+          <a href="#"><img src="imagenes/tiktok.jpg" alt="TikTok" /></a>
+          <a href="#"><img src="imagenes/whatsapp.jpg" alt="WhatsApp" /></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Glam Lips — Todos los derechos reservados 💋</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
